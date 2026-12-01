@@ -1,0 +1,28 @@
+{
+  "name": "n8n-nodes-ezstat",
+  "version": "0.1.0",
+  "description": "n8n node for EzStat (https://ezstat.dev): record counts and values, list and read stats. StatHat-compatible metrics.",
+  "keywords": ["n8n-community-node-package", "ezstat", "metrics", "stathat", "monitoring"],
+  "license": "MIT",
+  "homepage": "https://ezstat.dev",
+  "author": { "name": "EzStat", "url": "https://ezstat.dev" },
+  "repository": { "type": "git", "url": "https://github.com/clira-dev/n8n-nodes-ezstat.git" },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && cp nodes/EzStat/ezstat.svg dist/nodes/EzStat/",
+    "prepack": "npm run build"
+  },
+  "files": ["dist", "index.js"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/EzStatApi.credentials.js"],
+    "nodes": ["dist/nodes/EzStat/EzStat.node.js"]
+  },
+  "devDependencies": {
+    "n8n-workflow": "*",
+    "typescript": "^5.6.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
