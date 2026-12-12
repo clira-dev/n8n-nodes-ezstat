@@ -45,10 +45,11 @@ jobs:
         run: |
           v=$(node -p 'require("./package.json").version')
           test "v$v" = "$GITHUB_REF_NAME"
-      - name: Install and build (no test suite yet, so the TypeScript build is the check)
+      - name: Install, lint, build and test
         run: |
           npm ci
-          npm run build
+          npm run lint
+          npm test
       - name: Publish with provenance (OIDC trusted publishing, no token)
         run: |
           v=$(node -p 'require("./package.json").version')
