@@ -23,7 +23,7 @@
   "scripts": {
     "build": "tsc && cp nodes/EzStat/ezstat.svg dist/nodes/EzStat/",
     "lint": "eslint nodes credentials",
-    "test": "npm run build && node --test tests/",
+    "test": "npm run build && node --test tests/*.test.mjs",
     "prepack": "npm run build"
   },
   "files": [
