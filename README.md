@@ -13,7 +13,7 @@ Record Count and Record Value send a stable `timestamp` (the execution's start t
 This needs **n8n 1.121.0 or newer** (the first releases that expose the execution start time). On older n8n, or if n8n supplies no execution id, a write fails without sending.
 
 ## Install
-This package is not on npm yet. To install from source, clone this repo, run `npm install && npm run build`, and link the folder into `~/.n8n/nodes` (for example `mkdir -p ~/.n8n/nodes && cd ~/.n8n/nodes && npm install /path/to/n8n-nodes-ezstat`), then restart n8n.
+In n8n, open **Settings → Community Nodes → Install**, enter `n8n-nodes-ezstat`, and confirm. For self-hosted n8n without the UI, run `npm install n8n-nodes-ezstat` in `~/.n8n/nodes` and restart n8n. Package: https://www.npmjs.com/package/n8n-nodes-ezstat
 
 ## Development
 `npm run build`, `npm test` (unit tests for the retry-safe write path), `npm run lint`.
