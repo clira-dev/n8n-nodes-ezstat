@@ -18,6 +18,6 @@ In n8n, open **Settings → Community Nodes → Install**, enter `n8n-nodes-ezst
 ## Development
 `npm run build`, `npm test` (unit tests for the retry-safe write path), `npm run lint`.
 
-Status: early beta (0.1.1). Issues and feedback are welcome.
+Status: early beta (0.1.2). Issues and feedback are welcome.
 
 Docs: https://ezstat.dev/docs
