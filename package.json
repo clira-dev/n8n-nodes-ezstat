@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-ezstat",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "n8n node for EzStat (https://ezstat.dev): record counts and values, list and read stats. StatHat-compatible metrics.",
   "keywords": [
     "n8n-community-node-package",
